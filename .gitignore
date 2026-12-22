@@ -3,3 +3,6 @@ node_modules/
 *.prompt.txt
 refs/
 _verify*
+
+# Working notes stay on this PC (this repo is public)
+CLAUDE.md
